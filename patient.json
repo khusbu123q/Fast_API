@@ -1,0 +1,7 @@
+{
+  "P001": {"name": "Kiran Nair", "city": "Chennai", "age": 32, "gender": "female", "height": 1.62, "weight": 58.0, "bmi": 22.10, "verdict": "Normal"},
+  "P002": {"name": "Rohan Desai", "city": "Ahmedabad", "age": 45, "gender": "male", "height": 1.72, "weight": 92.0, "bmi": 31.09, "verdict": "Obese"},
+  "P003": {"name": "Priya Iyer", "city": "Hyderabad", "age": 26, "gender": "female", "height": 1.58, "weight": 42.0, "bmi": 16.83, "verdict": "Underweight"},
+  "P004": {"name": "Amit Joshi", "city": "Delhi", "age": 38, "gender": "male", "height": 1.78, "weight": 78.0, "bmi": 24.61, "verdict": "Normal"},
+  "P005": {"name": "Divya Reddy", "city": "Jaipur", "age": 29, "gender": "female", "height": 1.60, "weight": 82.0, "bmi": 32.03, "verdict": "Obese"}
+}
